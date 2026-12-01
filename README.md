@@ -82,4 +82,3 @@ O sistema conta com duas áreas principais:
 ---
 
 ## 📁 Estrutura de Pastas
-
