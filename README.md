@@ -82,3 +82,13 @@ O sistema conta com duas áreas principais:
 ---
 
 ## 📁 Estrutura de Pastas
+
+---
+## 👤 Autor
+
+**Criado por AfanazioDev**
+
+- 🐙 GitHub: [@AfanazioDev](https://github.com/AfanazioDev)
+- 💼 LinkedIn: [linkedin.com/in/afanaziodev](https://linkedin.com/in/afanaziodev)
+- 🌐 Website: [afanaziodev.com](https://afanaziodev.com)
+- ✉️ Email: contato@afanaziodev.com
