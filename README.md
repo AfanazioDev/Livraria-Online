@@ -27,7 +27,7 @@ Sistema completo de catálogo de livros com painel administrativo, desenvolvido 
 - [Melhorias Futuras](#-melhorias-futuras)
 - [Contribuição](#-contribuição)
 - [Licença](#-licença)
-- [Autor](#-autor)
+- [Autor](#autor)
 
 ---
 
